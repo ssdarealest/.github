@@ -132,6 +132,10 @@ for more information, you can visit my [website](https://alyosha.is-a.dev).
 
 <img width="2560" height="1440" alt="HXdYmRsbEAAltb9" src="https://github.com/user-attachments/assets/f8bae3ca-7dfe-4c17-9944-594bf2b6aa19" />
 
+<p align="center">
+  *voyager, my beloved girl*
+</p>
+
 ---
 
 <p align="center">copyright @ 2026 alexoy vladimirov
