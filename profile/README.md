@@ -1,11 +1,11 @@
 <img width="1921" height="901" alt="Artboard 2" src="https://github.com/user-attachments/assets/6e5115f3-9b40-4cc7-8759-29c08c4befdc" />
 
-<h1 align="center">Alexoy Vladimirov</h1>
+<h1 align="center">alexoy vladimirov ☁️</h1>
 
 <div align="center">
-Young, passonate & curious developer, skimming through massive documents to find the best solution to solve a problem out!<br>
-Morning, I'm a normal student, but when I back from school, I'm a developer!<br>
-You can call me Alyosha/Alisha, that's my short name.
+young, passonate & curious developer, skimming through massive documents to find the best solution to solve a problem out!<br>
+morning, I'm a normal student, but when I back from school, I'm a developer!<br>
+you can call me Alyosha/Alisha, that's my short name.
 
 ---
 
@@ -15,30 +15,33 @@ You can call me Alyosha/Alisha, that's my short name.
 
 ![img](https://osekai.net/profiles/img/banner.svg?id=39278078)
 
-# About me
+# 👋 little bit about me
 
-Hello World! I'm Alexoy Vladimirov, a young & passonate developer from Vietnam, love to break things (i guess) and find out how it work. I love to build new things & ship it to the community as a OSS (open-source software), love to discuss with others & work with talent developers around me. At the age of 17, I've become fluent with a lot of well-known programming language such as C++, Java, React, etc. I've working as a frontend & backend developer for 4 years, and I would like to follow the path to become a professional developer!
+hello world! i'm **Alexoy Vladimirov**, a young & passonate developer from **Vietnam**, love to break things (i guess) and find out how it work. i love to build new things & ship it to the community as a OSS (open-source software), love to discuss with others & work with talent developers around me. at the age of 17, i've become fluent with a lot of well-known programming language such as C++, Java, React, etc. i've working as a frontend & backend developer for 4 years, and i would like to follow the path to become a professional developer!
 
-## Quick information about me
-* Known as [@akk1to](https://github.com/akk1to) in the past.
-* My birthday is November 20th, 2009 (currently I'm 17yrs old).
-* Living at Ho Chi Minh City, Vietnam. My IP adress is 127.0.20.1 (pls send me 50TBps, I wanna test my network :p)
-* My timezone is GMT+07, work from 07:00 AM to 08:30 PM based on local timezone.
-* Currently a third-year @ [**Ben Cat High School**](https://thptbencat.edu.vn/), means that I'm at K12.
-* Founder @ [NekoTech Foundation](https://nekofoundation.tech) & Head Admin @ [CoffoxMC](https://langbangvn.net).
-* Student @ HTB Academy, Google Education & AWS Education.
-* Love playing games, especially osu!, Valorant, CS2 and Minecraft. Working as a Minecraft Server Developer as well.
-* Love to watch anime (romcom, isekai, fantasy & combat), horror fan & korean series enjoyer.
-* Triple-boot, Arch Linux, Windows and Kali Linux on one PC.
-* GPG key: (not available)
-* My Website: alyosha.moe (not available)
-For more information, you can visit my Website or contact me on Discord.
+## ❔ some facts of me that i want to share
+* known as [@akk1to](https://github.com/akk1to) in the past.
+* my birthday is November 20th, 2009 (currently I'm 18yrs old).
+* living at **Ho Chi Minh City, Vietnam**; my IP adress is 127.0.20.1 (pls send me 50TBps, i wanna test my network :p)
+* my timezone is gmt+07, mostly i'll be at school.
+* currently a third-year @ [**Ben Cat High School**](https://thptbencat.edu.vn/).
+* founder @ [nekoTech foundation](https://nekofoundation.tech) & foss developer/contributor @ everywhere
+* student @ hackthebox, google academy and aws education
+* love playing games, especially osu! (my [profile](https://osu.ppy.sh/u/SsdaRealest) is here!), Valorant, Honkai: Star Rail and Minecraft. working as a Minecraft Server Developer as well
+* love to watch anime (romcom, isekai, fantasy & combat), horror fan & korean series enjoyer
+* gpg key: (not available)
+* my website: [alyosha.is-a.dev](https://alyosha.is-a.dev)
+for more information, you can visit my [website](https://alyosha.is-a.dev).
 
-## Projects
+## 📖 projects i'm working on
 
-Now building [NekoAI Project](https://nekoai.is-a.dev). Further information will be provided soon.
+- lead developer @ [NekoAI Project](https://nekoai.is-a.dev)
+- developer @ [NemoMusic](https://github.com/nekoo-moe/NemoMusic)
+- developer @ [NekoStream](https://stream.nekofoundation.tech)
+- supporter & tester @ [is-a.dev](https://is-a.dev)
+- outside contributor @ [HypixelRecreation](https://github.com/Swofty-Developments/HypixelRecreation)
 
-## Discord status
+## ☁️ social status
 ![status](https://api.statusbadges.me/badge/status/727497287777124414?style=for-the-badge)
 ![playing](https://api.statusbadges.me/badge/playing/727497287777124414?style=for-the-badge)
 ![vscode](https://api.statusbadges.me/badge/vscode/727497287777124414?style=for-the-badge)
@@ -48,7 +51,15 @@ Now building [NekoAI Project](https://nekoai.is-a.dev). Further information will
   <img src="https://lanyard.cnrad.dev/api/727497287777124414" width="800" />
 </p>
 
-## Favourite albums:
+<p align="center">
+  <img align="center" src="https://img.anili.st/user/7119125" width="800">
+</p>
+
+<p align="center">
+  <img align="center" src="https://osu-sig.s23.moe/card?user=SsdaRealest&mode=std&lang=en&animation=true&hue=200" width="800">
+</p>
+
+## 🎶 favourite albums
 
 <p align="center">
   <table align="center">
@@ -91,34 +102,7 @@ Now building [NekoAI Project](https://nekoai.is-a.dev). Further information will
   </table>
 </p>
 
-## Anime Stats
-<p align="center">
-  <img align="center" src="https://img.anili.st/user/7119125" width="800">
-</p>
-
-## osu! Stats
-
-My osu! Profile: https://osu.ppy.sh/u/SsdaRealest
-
-<p align="center">
-  <img align="center" src="https://osu-sig.s23.moe/card?user=SsdaRealest&mode=std&lang=en&animation=true&hue=200" width="800">
-</p>
-
-## Blogpost & Research
-
-- June 12, 2026 - [#securityshare: Setup your own “Bunker-server” with your own Hardware — Part 1](https://ssdarealest.medium.com/securityshare-setup-your-own-bunker-server-with-your-own-hardware-part-1-1de638a92549)
-
-## Donate for me
-
-If you wanna support my work, please donate for me using these address:
-- BTC: `bc1qgvaj966er735na8gszeqtg3h8gcywdt8kgt5t3`
-- ETH: `0xb2D4d15118EB026835B234D17F65Ff9946A30C04`
-- USDT: `0xb2D4d15118EB026835B234D17F65Ff9946A30C04`
-
-## Contact me through
-
-> [!NOTE]
-> For quick reply, please message me on Discord (@undefiinedstate)
+## 💬 contact me through
 
 <p align="left">
 <a href="https://github.com/ssdarealest" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="ssdarealest" height="30" width="40" /></a>
@@ -134,21 +118,20 @@ If you wanna support my work, please donate for me using these address:
 </p>
 
 <p align="center"> 
-  Visitor count<br>
+  visitor count<br>
   <img src="https://count.getloli.com/@ssdarealest?name=ssdarealest&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" /><br>
 </p>
 
 ***
 
 <p align="center">
-  Thank you for visiting my profile!<br>
-  Contact through mail: ssdarealeast@proton.me<br>
-  Contact through Discord: @ssdarealest
+  thank you for visiting my profile!<br>
+  contact through mail: ssdarealeast@proton.me<br>
+  contact through Discord: @ssdarealest
 </p>
 
-<img width="3506" height="960" alt="68747470733a2f2f63646e2e696d6763686573742e636f6d2f66696c65732f3665616537333338656232372e6a7067" src="https://github.com/user-attachments/assets/d1bfc761-8ceb-4d7a-b7bd-118c36bf38e2" />
-
+<img width="2560" height="1440" alt="HXdYmRsbEAAltb9" src="https://github.com/user-attachments/assets/f8bae3ca-7dfe-4c17-9944-594bf2b6aa19" />
 
 ---
 
-<p align="center">Copyright @ 2026 Alexoy Vladimirov
+<p align="center">copyright @ 2026 alexoy vladimirov
