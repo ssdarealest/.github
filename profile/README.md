@@ -33,6 +33,12 @@ hello world! i'm **Alexoy Vladimirov**, a young & passonate developer from **Vie
 * my website: [alyosha.is-a.dev](https://alyosha.is-a.dev)
 for more information, you can visit my [website](https://alyosha.is-a.dev).
 
+> 🎉 **special: year-end 2026!**
+> 
+> over the past year, i've commited **2,500 times** (counted this commit also) to **more than 35 repositories**! that's an incredible number, during a very busy year like 2026. thanks for everyone that always supporting me! love y'all 💖!
+> 
+> [**take a look on my git-wrapped ✨**](https://git-wrapped.com/?u=ssdarealest)
+
 ## 📖 projects i'm working on
 
 - lead developer @ [NekoAI Project](https://nekoai.is-a.dev)
